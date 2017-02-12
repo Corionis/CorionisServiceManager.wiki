@@ -1,5 +1,4 @@
-Welcome to the Corionis Service Manager wiki!
+Welcome to the Corionis Service Manager wiki.
 
-This project is new. No real working code is available yet. Doing periodic commits for backup purposes.
+The current documentation and other information is on the [Home Page](https://corionis.github.io/CorionisServiceManager/).
 
-Visit again later for further developments.
