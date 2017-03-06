@@ -1,4 +1,4 @@
-Corionis Service Manager Wiki
+# Corionis Service Manager Wiki
 
 **Note:** This is the development section of the project. If you just want to use the Corionis Service Manager go to the public site at https://corionis.github.io/CorionisServiceManager/.
 
